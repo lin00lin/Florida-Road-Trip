@@ -1,0 +1,12 @@
+# 產生器用的暫存檔
+_gen.py
+_files.json
+__pycache__/
+.DS_Store
+Thumbs.db
+# 影片放在 Google Drive，網頁用 Drive 播放器（GitHub 單檔上限 100MB）
+*.mp4
+# 主頁原圖（網頁用的是 home/ 裡壓縮過的 webp）
+Day*.png
+Home Page.png
+home/_sheet.jpg
